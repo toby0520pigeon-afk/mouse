@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>蒼瀾的淨水之旅</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=Noto+Sans+TC:wght@400;500;700;900&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app" id="app">
+  <div class="topbar"><span class="brand">蒼瀾的淨水之旅</span><button class="chip" id="snd" type="button">♪ 聲音：開</button></div>
+  <header class="hud" id="hud" hidden>
+    <div class="hud-top">
+      <div class="hud-face"><canvas id="hf" width="72" height="72" aria-hidden="true"></canvas></div>
+      <div class="hud-meter">
+        <div class="hud-label"><span>蒼瀾的汙染程度</span><b class="mono" id="hud-num">80%</b></div>
+        <div class="bar"><i id="hud-bar"></i><span class="delta" id="hud-delta"></span></div>
+      </div>
+    </div>
+    <ol class="track" id="track"></ol>
+  </header>
+
+  <div class="stage" id="stage">
+    <canvas id="cv" width="512" height="288" role="img" aria-label="像素風下水道場景，主角、水精靈蒼瀾與老鼠"></canvas>
+    <div class="signs" id="signs"></div>
+    <div class="pad" id="pad" hidden>
+      <div><button class="pb" id="bl" type="button" aria-label="向左走">◀</button><button class="pb" id="br" type="button" aria-label="向右走">▶</button></div>
+      <button class="pb" id="bj" type="button" aria-label="跳">跳</button>
+    </div>
+  </div>
+  <section class="panel" id="panel"></section>
+  <details class="notes" id="notes" hidden><summary id="notes-sum">蒼瀾的筆記</summary><div class="notes-body" id="notes-body"></div></details>
+  <p class="foot">遊戲中的數字是為了教學而簡化的模型，不是實際監測資料。</p>
+</div>
+
+<script src="game.js"></script>
+</body>
+</html>
